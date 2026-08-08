@@ -1,0 +1,38 @@
+:host {
+  margin-top: auto;
+}
+
+.pie-pagina {
+  padding: 2.5rem clamp(1.25rem, 5vw, 4rem) 1.5rem;
+  color: #dce8ee;
+  background-color: #2497b7;
+ 
+}
+
+.contenido-pie {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+}
+
+.marca-pie a {
+  color: #ffffff;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+.marca-pie p,
+.informacion-pie p {
+  margin: 0.45rem 0 0;
+  color: #0a0a0a;
+  font-size: 0.9rem;
+}
+
+.informacion-pie h2 {
+  margin: 0 0 0.75rem;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+

@@ -1,0 +1,14 @@
+<form [formGroup]="formularioContacto" (ngSubmit)="enviar()">
+  <label for="name">Nombre</label>
+  <input
+    id="name" formControlName="name" type="text" maxlength="20" required placeholder="Ingresa el nombre">
+
+  <label for="email">Email</label>
+  <input id="email" formControlName="email" type="email" required placeholder="Ingresa el correo electrónico">
+
+  <label for="telefono">Teléfono</label>
+  <input id="telefono" formControlName="telefono" type="tel" maxlength="10" required title="Ingresa un número de hasta 10 dígitos" placeholder="Ingresa el número de teléfono"
+  >
+
+  <button type="submit">Enviar</button>
+</form>

@@ -1,0 +1,81 @@
+:host {
+  display: grid;
+  min-height: 620px;
+  padding: 4rem 1.5rem;
+  place-items: center;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(71, 200, 243, 0.18), transparent 25rem),
+    #f4fafb;
+}
+
+form {
+  display: grid;
+  gap: 0.65rem;
+  width: min(100%, 480px);
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  background-color: #ffffff;
+  border: 1px solid #dfeaec;
+  border-radius: 16px;
+  box-shadow: 0 18px 50px rgba(23, 54, 74, 0.12);
+}
+
+label {
+  margin-top: 0.55rem;
+  color: #17364a;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+label:first-child {
+  margin-top: 0;
+}
+
+input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  color: #25364a;
+  background-color: #fbfdfd;
+  border: 1px solid #c8d6da;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border-color: #22a6a1;
+  box-shadow: 0 0 0 3px rgba(34, 166, 161, 0.13);
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.9rem 1.25rem;
+  color: #ffffff;
+  font-weight: 700;
+  background-color: #168686;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #116d6d;
+  transform: translateY(-1px);
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(22, 134, 134, 0.3);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  :host {
+    min-height: 520px;
+    padding: 2.5rem 1rem;
+  }
+
+  form {
+    padding: 1.35rem;
+    border-radius: 12px;
+  }
+}
