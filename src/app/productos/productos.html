@@ -5,6 +5,11 @@
 <div class="lista-productos">
   @for (producto of productos; track producto.id) {
     <div class="producto">
+      <img
+        class="producto-imagen"
+        [src]="producto.imagen"
+        [alt]="'Imagen de ' + producto.nombre"
+      />
       <h3>{{ producto.nombre }}</h3>
       <p>${{ producto.precio }}</p>
       <p>{{ producto.stock }}</p>
